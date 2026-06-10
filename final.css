@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #500091, #ff00bf83);
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    padding: 30px;
+}
+
+/* caixa principal estilo vidro */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+
+    padding: 50px;
+    border-radius: 30px;
+
+    max-width: 700px;
+    width: 100%;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+    color: white;
+}
+
+/* título principal */
+h1 {
+    font-size: 3em;
+    margin-bottom: 15px;
+
+    text-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* mensagens */
+.mensagem {
+    font-size: 1.2em;
+    line-height: 1.6;
+
+    margin: 18px 0;
+
+    opacity: 0.95;
+}
+
+/* frase final destacada */
+.destaque {
+    font-size: 1.6em;
+    font-weight: bold;
+
+    margin-top: 25px;
+
+    color: #fff;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+/* galeria */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+}
+
+.galeria img {
+    width: 220px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    transition: 0.3s ease;
+
+    animation: float 4s ease-in-out infinite;
+}
+
+.galeria img:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+/* título final */
+h2 {
+    margin-top: 35px;
+    font-size: 1.8em;
+
+    text-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* texto grande romântico */
+.amor-infinito {
+    font-size: 1.1em;
+    line-height: 1.7;
+
+    margin-top: 20px;
+
+    opacity: 0.95;
+}
+
+.contador {
+    margin-top: 40px;
+
+    font-size: 1.3em;
+
+    font-weight: bold;
+
+    color: white;
+
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+/* assinatura */
+.assinatura {
+    margin-top: 30px;
+    font-size: 1.2em;
+
+    font-style: italic;
+
+    opacity: 0.9;
+}
+
+/* animação flutuante */
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}

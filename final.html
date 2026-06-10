@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Namorados ❤️</title>
+
+    <link rel="stylesheet" href="final.css">
+</head>
+
+<body>
+
+    <div class="container">
+<h1>Você conseguiu! Vai Tomando kkkkkkkkkk ❤️</h1>
+
+<p class="mensagem">
+    Obrigado por fazer parte da minha vida.
+</p>
+
+<p class="mensagem">
+    Cada momento ao seu lado torna meus dias mais felizes.
+</p>
+
+<p class="mensagem">
+    A melhor parte dessa aventura nunca foi chegar ao final...
+</p>
+
+<p class="destaque">
+    Foi ter encontrado você. ❤️
+</p>
+
+<div class="galeria">
+
+    <img src="foto 1.jpeg" alt="Nossa foto 1">
+
+    <img src="foto 2.jpeg" alt="Nossa foto 2">
+
+    <img src="foto3.jpeg" alt="Nossa foto 3">
+
+    <img src="foto4.jpeg" alt="Nossa foto 4">
+
+    <img src="foto5.jpeg" alt="Nossa foto 5">
+
+    <img src="foto6.jpeg" alt="Nossa foto 6">
+
+
+</div>
+
+<h2>Feliz Dia dos Namorados ❤️</h2>
+
+<p class="amor-infinito">
+    Eu te amo infinitos milhões de todos os universos existentes. ❤️<br><br>
+
+    Eu te amo mais do que os grãos de areia de todas as praias do planeta.<br><br>
+
+    Mais do que todas as estrelas do universo.<br><br>
+
+    E, mesmo que existissem infinitos universos, em cada um deles eu escolheria você. ❤️
+    obrigado por ser minha companheira, minha amiga, meu amor. Você é a melhor parte de mim e 
+    eu sou eternamente grato por ter você ao meu lado.
+</p>
+
+<p class="contador">
+    Estamos escrevendo essa história há
+    <span id="dias-juntos"></span> dias ❤️
+</p>
+
+<p class="assinatura">
+    Com amor,<br>
+    Anthony ❤️
+</p>
+
+<script>
+    const inicio = new Date("2023-12-17");
+    const hoje = new Date();
+
+    const diferenca = hoje - inicio;
+
+    const dias = Math.floor(diferenca / (1000 * 60 * 60 * 24));
+
+    document.getElementById("dias-juntos").textContent = dias;
+</script>
+
+    </div>
+
+    <button id="tocar-musica">Clique aqui ❤️</button>
+
+<script>
+    const musicaFinal = new Audio("foa.MP3");
+
+    musicaFinal.loop = true;
+    musicaFinal.volume = 0.5;
+
+    document.getElementById("tocar-musica").addEventListener("click", () => {
+        musicaFinal.play();
+        document.getElementById("tocar-musica").style.display = "none";
+    });
+</script>
